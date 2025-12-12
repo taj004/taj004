@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi there, wellcome to my GitHub profile
+
+I have developed codes that investigates transport processes in fractured porous media. Specifically, I have implemented
+1) Approaches to simulate reactive transport in fractured media
+2) A setup for investigating how fracture networks affect solute and energy transport 
+
 
 <!--
 **taj004/taj004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
