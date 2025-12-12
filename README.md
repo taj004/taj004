@@ -3,14 +3,14 @@
 I have a PhD in Mathematics from the University of Bergen.
 
 During my PhD, I have implemented
-1) Simulation methods for reactive transport in fractured porous media.
+1) Simulation approaches for reactive transport in fractured porous media.
 2) A setup for investigating how fracture networks affect solute and energy transport, in light of lithium and energy production.
 
-For the codes, please go to 
+For the codes, please see 
 * [Fully_coupled_THC](https://github.com/taj004/Fully_coupled_THC) and [PorePy-Reaktoro-coupling](https://github.com/taj004/PorePy-Reaktoro-coupling) for the reactive transport codes.  
-* [lithium_and_temperature](https://github.com/taj004/lithium_and_temperature) for the simulation setup for how fracture networks impact energy and solute transport.  
+* [lithium_and_temperature](https://github.com/taj004/lithium_and_temperature) for the setup for how fracture networks impact energy and solute transport.  
 
-If you are considering large-scale reactive transport simulations, I highlight the PorePy-Reaktoro coupling, which uses the dedicated codes [PorePy](https://github.com/pmgbergen/porepy) and [Reaktoro](https://github.com/reaktoro/reaktoro) to simulate larger reactive transport simulations in fractured geometries.
+In particular, if you are considering large-scale reactive transport simulations, I highlight the PorePy-Reaktoro coupling. It uses the dedicated solvers [PorePy](https://github.com/pmgbergen/porepy) and [Reaktoro](https://github.com/reaktoro/reaktoro) for simulating larger reactive transport problems in fractured geometries.
 
 <!--
 **taj004/taj004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
